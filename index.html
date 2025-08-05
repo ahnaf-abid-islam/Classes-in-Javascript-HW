@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Classes in JavaScript</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 20px 30px;
+      margin: 15px 0;
+      width: 320px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    strong {
+      color: #ffd700;
+    }
+  </style>
+</head>
+<body>
+  <h1>This is an Example Of A JavaScript Class</h1>
+  <div class="card">
+    <p id="student1"></p>
+  </div>
+  <div class="card">
+    <p id="student2"></p>
+  </div>
+
+  <script>
+    class Student {
+      constructor(greeting, goodbye) {
+        this.greeting = greeting;
+        this.goodbye = goodbye;
+      }
+    }
+
+    let Ahnaf = new Student("👋 Hi! I'm Ahnaf. Nice to meet you!", "👋 Bye! See you next time.");
+    let Yashfi = new Student("👋 Hello! I'm Yashfi. Hope you're doing well!", "👋 Goodbye! Catch you later.");
+
+    document.getElementById("student1").innerHTML = Ahnaf.greeting;
+
+    document.getElementById("student2").innerHTML = Yashfi.goodbye;
+  </script>
+</body>
+</html>
